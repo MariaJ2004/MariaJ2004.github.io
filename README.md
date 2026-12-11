@@ -1,24 +1,63 @@
-# Portafolio · MariaJ2004.github.io
+# mariaj2004.github.io · Portafolio
 
-Sitio web personal de **María José Clavijo**: portafolio de proyectos de IoT, sistemas
-embebidos, ciberseguridad y desarrollo de software.
+Sitio personal de **María José Clavijo Rodríguez** con estética de **terminal Linux**,
+enfocado en ciberseguridad, pentesting e IoT.
 
-Publicado con **GitHub Pages** en 👉 https://mariaj2004.github.io
+🌐 **En vivo:** https://mariaj2004.github.io
 
-## Estructura
+---
+
+## 🧩 Contenido
+
+- **Hero** tipo terminal con efecto *typing* de roles.
+- **Sobre mí** con enfoque en ciberseguridad.
+- **Proyectos** con filtros por categoría (seguridad, IoT, software, juegos).
+- **Enfoque** de trabajo y **contacto**.
+
+---
+
+## 🗂️ Estructura
 
 ```
 .
 ├── index.html    # Contenido del sitio
-├── styles.css    # Estilos (tema oscuro, responsive)
-└── script.js     # Filtros de proyectos, menú móvil y animaciones
+├── styles.css    # Tema terminal (verde/negro, scanlines, tipografía mono)
+├── script.js     # Filtros, menú móvil, reveal y efecto typing
+└── .nojekyll     # Evita el procesado de Jekyll en GitHub Pages
 ```
 
-## Cómo editar
+Sin frameworks ni dependencias: HTML, CSS y JavaScript puro.
 
-- **Agregar un proyecto:** copia una tarjeta `<article class="card" data-tags="...">` en
+---
+
+## ✏️ Cómo editar
+
+- **Agregar un proyecto:** copia un `<article class="card" data-tags="...">` en
   `index.html` y ajusta título, descripción, etiquetas y enlace.
-- **Categorías:** el atributo `data-tags` acepta `iot`, `seguridad`, `software`, `juegos`.
-- **Estilos:** los colores están en las variables CSS al inicio de `styles.css`.
+- **Categorías válidas** en `data-tags`: `seguridad`, `iot`, `software`, `juegos`.
+- **Colores y tipografía:** variables CSS al inicio de `styles.css`.
 
-No requiere build ni dependencias: es HTML, CSS y JavaScript puro.
+### Paleta
+
+| Token | Valor | Uso |
+| :--- | :--- | :--- |
+| `--bg` | `#04070a` | Fondo |
+| `--green` | `#25f08a` | Acento principal / prompt |
+| `--amber` | `#ffc65c` | Rutas y detalles |
+| `--red` | `#ff5f56` | Errores |
+
+---
+
+## 🚀 Publicación
+
+GitHub Pages sirve la rama `main` desde la raíz. Cada `push` republica el sitio
+automáticamente en pocos minutos.
+
+---
+
+## 👩‍💻 Autora
+
+**María José Clavijo Rodríguez**
+
+- 🐙 GitHub: [@MariaJ2004](https://github.com/MariaJ2004)
+- 💼 LinkedIn: [María José Clavijo Rodríguez](https://www.linkedin.com/in/maria-jos%C3%A9-clavijo-rodriguez)
