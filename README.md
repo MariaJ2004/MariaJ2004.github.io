@@ -10,9 +10,10 @@ enfocado en ciberseguridad, pentesting e IoT.
 ## 🧩 Contenido
 
 - **Hero** tipo terminal con efecto *typing* de roles.
-- **Sobre mí** con enfoque en ciberseguridad.
-- **Proyectos** con filtros por categoría (seguridad, IoT, software, juegos).
-- **Enfoque** de trabajo y **contacto**.
+- **Sobre mí** con enfoque en ciberseguridad (redes, malware, fundamentos de pentesting).
+- **Proyectos** ordenados por relevancia y con filtros por categoría.
+- **Enfoque** de trabajo (incluye mirada de blue team).
+- **Certificaciones** y **contacto**.
 
 ---
 
@@ -20,10 +21,12 @@ enfocado en ciberseguridad, pentesting e IoT.
 
 ```
 .
-├── index.html    # Contenido del sitio
-├── styles.css    # Tema terminal (verde/negro, scanlines, tipografía mono)
-├── script.js     # Filtros, menú móvil, reveal y efecto typing
-└── .nojekyll     # Evita el procesado de Jekyll en GitHub Pages
+├── index.html        # Contenido del sitio
+├── styles.css        # Tema terminal (verde/negro, scanlines, tipografía mono)
+├── script.js         # Filtros, menú móvil, reveal y efecto typing
+├── assets/
+│   └── og-image.png  # Imagen para compartir en LinkedIn (1200×630)
+└── .nojekyll         # Evita el procesado de Jekyll en GitHub Pages
 ```
 
 Sin frameworks ni dependencias: HTML, CSS y JavaScript puro.

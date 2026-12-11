@@ -29,6 +29,7 @@ if (navToggle && navLinks) {
 const chips = Array.from(document.querySelectorAll(".chip"));
 const cards = Array.from(document.querySelectorAll("#project-grid .card"));
 const empty = document.querySelector(".empty");
+const divider = document.querySelector(".grid-divider");
 
 chips.forEach((chip) => {
   chip.addEventListener("click", () => {
@@ -49,6 +50,8 @@ chips.forEach((chip) => {
       if (show) visible += 1;
     });
 
+    // El separador "otros proyectos" solo tiene sentido sin filtro.
+    if (divider) divider.classList.toggle("is-hidden", filter !== "all");
     if (empty) empty.hidden = visible > 0;
   });
 });
@@ -74,43 +77,46 @@ if ("IntersectionObserver" in window) {
 }
 
 // ---------- Efecto typing en el hero ----------
+// El HTML ya contiene el rol por defecto, así que si el JS falla
+// o el navegador prefiere menos movimiento, el texto sigue visible.
 const typedEl = document.getElementById("typed");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const ROLES = [
-  "ciberseguridad · pentesting",
-  "análisis de redes y tráfico",
-  "laboratorios de hacking ético",
-  "automatización con Python y Bash",
+  "Analista de ciberseguridad en formación",
+  "Análisis de redes y tráfico",
+  "Análisis de malware en laboratorio",
+  "Fundamentos de pentesting",
   "IoT y sistemas embebidos",
 ];
 
 if (typedEl && !reduceMotion) {
   let roleIndex = 0;
-  let charIndex = 0;
+  let charIndex = ROLES[0].length; // arranca mostrando el rol completo
   let deleting = false;
 
   const tick = () => {
     const current = ROLES[roleIndex];
     typedEl.textContent = current.slice(0, charIndex);
 
-    let delay = deleting ? 35 : 70;
+    let delay = deleting ? 32 : 62;
 
-    if (!deleting && charIndex === current.length) {
-      delay = 1900; // pausa al terminar de escribir
+    if (!deleting && charIndex >= current.length) {
+      delay = 2100; // pausa con el rol completo
       deleting = true;
-    } else if (deleting && charIndex === 0) {
+    } else if (deleting && charIndex <= 0) {
       deleting = false;
       roleIndex = (roleIndex + 1) % ROLES.length;
-      delay = 320;
+      charIndex = 0;
+      delay = 300;
+    } else {
+      charIndex += deleting ? -1 : 1;
     }
 
-    charIndex += deleting ? -1 : 1;
     window.setTimeout(tick, delay);
   };
 
-  charIndex = 0;
-  tick();
-} else if (typedEl) {
+  window.setTimeout(tick, 2100);
+} else if (typedEl && !typedEl.textContent.trim()) {
   typedEl.textContent = ROLES[0];
 }
