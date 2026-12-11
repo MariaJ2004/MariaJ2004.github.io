@@ -12,7 +12,6 @@ enfocado en ciberseguridad, pentesting e IoT.
 - **Hero** tipo terminal con efecto *typing* de roles.
 - **Sobre mí** con enfoque en ciberseguridad (redes, malware, fundamentos de pentesting).
 - **Proyectos** ordenados por relevancia y con filtros por categoría.
-- **Enfoque** de trabajo (incluye mirada de blue team).
 - **Certificaciones** y **contacto**.
 
 ---

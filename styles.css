@@ -358,20 +358,6 @@ h1.name::before { content: ""; }
 .card.is-hidden { display: none; }
 .empty { text-align: center; color: var(--red); font-size: .82rem; padding: 2rem; }
 
-/* ---------- Enfoque ---------- */
-.pillars { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
-.pillar {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 1.2rem;
-  transition: border-color .2s, background .2s;
-}
-.pillar:hover { border-color: var(--green-dim); background: var(--panel-2); }
-.pillar-num { margin: 0 0 .5rem; font-size: .74rem; color: var(--green-dim); }
-.pillar h3 { font-size: .92rem; color: var(--text-strong); }
-.pillar p { font-size: .8rem; color: #a9c4b7; margin: 0; }
-
 /* ---------- Certificaciones ---------- */
 .certs { display: grid; grid-template-columns: 1.4fr 1fr; gap: 1rem; }
 .cert {
@@ -421,7 +407,6 @@ h1.name::before { content: ""; }
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .about-grid { grid-template-columns: 1fr; }
-  .pillars { grid-template-columns: repeat(2, 1fr); }
   .certs { grid-template-columns: 1fr; }
   .card-feature { grid-column: span 1; }
 }
@@ -453,7 +438,6 @@ h1.name::before { content: ""; }
 @media (max-width: 560px) {
   main { padding: 0 1rem .5rem; }
   .nav { padding: .8rem 1rem; }
-  .pillars { grid-template-columns: 1fr; }
   .term-status { gap: .5rem 1rem; }
   .actions .btn { flex: 1 1 auto; justify-content: center; }
   .card { padding: 1rem; }
